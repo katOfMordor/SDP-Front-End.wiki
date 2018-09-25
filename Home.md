@@ -20,7 +20,7 @@ At a high level the front-end will,in end,be able to perform the following tasks
 - Allow the user to click a "Generate" button that will display the generated timetable 
 - Allow the user to specify their own clash parameter(number of students) that defines a clash 
 - Allow the user to enter a student number and then retrieve and display a timetable for that particular student
-- As a user I should be able to Merge "the same" courses with different names and split courses.
+- The user should be able to Merge "the same" courses with different names and split courses.
 - Retrieve the dates of a set of exams that are specified by the user
 - Display all courses that interact with a certain course 
 
