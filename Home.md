@@ -11,18 +11,18 @@ The front end is responsible for the appearance and user interface of the system
 
 The csv files that the user uploads are:
 
-A registration csv file that lists a student by ID and all the courses each student is registered for
-A courses file that provides a list of all the courses offered by the university and their respective exams.
+1. A registration csv file that lists a student by ID and all the courses each student is registered for
+2. A courses file that provides a list of all the courses offered by the university and their respective exams.
 
 At a high level the front-end will,in end,be able to perform the following tasks:
 
-Allow the user to upload the two csv files through buttons
-Allow the user to click a "Generate" button that will display the generated timetable 
-Allow the user to specify their own clash parameter(number of students) that defines a clash 
-Allow the user to enter a student number and then retrieve and display a timetable for that particular student
-As a user I should be able to Merge "the same" courses with different names and split courses.
-Retrieve the dates of a set of exams that are specified by the user
-Display all courses that interact with a certain course 
+- Allow the user to upload the two csv files through buttons
+- Allow the user to click a "Generate" button that will display the generated timetable 
+- Allow the user to specify their own clash parameter(number of students) that defines a clash 
+- Allow the user to enter a student number and then retrieve and display a timetable for that particular student
+- As a user I should be able to Merge "the same" courses with different names and split courses.
+- Retrieve the dates of a set of exams that are specified by the user
+- Display all courses that interact with a certain course 
 
 Technology
 
